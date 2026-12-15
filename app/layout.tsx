@@ -3,31 +3,48 @@ import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
 
+import { siteUrl } from "@/lib/site";
+
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
 export const metadata: Metadata = {
-  title: "OMNYGEN | Desenvolvimento de Sites e Aplicativos",
+  metadataBase: new URL(siteUrl),
+  alternates: { canonical: "/" },
+  // Código da tag HTML do Google Search Console, definido na Vercel.
+  verification: process.env.GOOGLE_SITE_VERIFICATION
+    ? { google: process.env.GOOGLE_SITE_VERIFICATION }
+    : undefined,
+  title: {
+    default: "OMNYGEN | Sites, Aplicativos, Sistemas e Automações sob Medida",
+    template: "%s | OMNYGEN",
+  },
   description:
-    "OMNYGEN: Especialistas em desenvolvimento de sites de alta performance e aplicativos mobile inovadores.",
+    "A OMNYGEN desenvolve sites, aplicativos Android e iOS, sistemas sob medida, integrações e automações, da ideia à publicação e ao suporte.",
   keywords: [
-    "desenvolvimento web",
-    "aplicativos",
-    "apps",
-    "sites",
-    "UI/UX",
-    "OMNYGEN",
+    "desenvolvimento de sites",
+    "criação de aplicativos",
+    "aplicativo Android",
+    "aplicativo iOS",
+    "sistema sob medida",
+    "painel administrativo",
+    "integração de sistemas",
+    "API",
+    "automação de processos",
     "landing page",
     "SEO",
-    "mobile",
+    "UI/UX",
+    "OMNYGEN",
   ],
   authors: [{ name: "OMNYGEN" }],
   robots: { index: true, follow: true },
   icons: { icon: "/logo.jpg", apple: "/logo.jpg" },
   openGraph: {
-    title: "OMNYGEN | Desenvolvimento de Sites e Aplicativos",
+    title: "OMNYGEN | Sites, Aplicativos, Sistemas e Automações sob Medida",
     description:
-      "Engenharia de software premium, design de alta conversão e performance inigualável.",
+      "Sites, aplicativos, sistemas sob medida, integrações e automações, da ideia à publicação e ao suporte.",
     images: ["/logo.jpg"],
+    url: "/",
+    siteName: "OMNYGEN",
     locale: "pt_BR",
     type: "website",
   },

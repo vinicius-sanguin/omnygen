@@ -2,9 +2,11 @@ import Image from "next/image";
 import { whatsappLink } from "@/lib/whatsapp";
 
 const links = [
-  { href: "#inicio", label: "Início" },
-  { href: "#expertise", label: "Expertise" },
-  { href: "#contato", label: "Contato" },
+  { href: "/#servicos", label: "Serviços" },
+  { href: "/#processo", label: "Como trabalhamos" },
+  { href: "/#projetos", label: "Projetos" },
+  { href: "/#duvidas", label: "Dúvidas" },
+  { href: "/#contato", label: "Contato" },
 ];
 
 export function SiteHeader() {
@@ -12,7 +14,7 @@ export function SiteHeader() {
     <header className="fixed top-0 z-50 w-full border-b border-white/5 bg-omny-dark/90 shadow-lg backdrop-blur-lg">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
         <a
-          href="#inicio"
+          href="/#inicio"
           className="logo-lift flex min-w-0 items-center gap-2 sm:gap-3"
         >
           <Image
@@ -28,7 +30,7 @@ export function SiteHeader() {
           </span>
         </a>
 
-        <nav aria-label="Principal" className="hidden gap-10 md:flex">
+        <nav aria-label="Principal" className="hidden gap-6 lg:flex xl:gap-8">
           {links.map((link) => (
             <a
               key={link.href}

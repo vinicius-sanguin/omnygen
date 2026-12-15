@@ -1,6 +1,15 @@
 import { ArrowRight } from "lucide-react";
 import { whatsappLink } from "@/lib/whatsapp";
 
+const highlights = [
+  "Sites",
+  "Aplicativos",
+  "Sistemas",
+  "Integrações",
+  "Automações",
+  "SEO",
+];
+
 export function Hero() {
   return (
     <section
@@ -9,17 +18,30 @@ export function Hero() {
     >
       <div className="mx-auto flex w-full min-w-0 max-w-4xl flex-col items-center text-center">
         <span className="mb-6 max-w-full rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-[10px] font-semibold uppercase tracking-widest text-white/70 sm:text-xs">
-          Engenharia de software premium
+          Soluções digitais sob medida
         </span>
         <h1 className="w-full text-balance break-words text-4xl font-black leading-tight tracking-tight sm:text-5xl md:text-7xl">
-          Desenvolvimento de <span className="text-gradient">Sites</span> e{" "}
-          <span className="text-gradient">Aplicativos</span>
+          Tecnologia <span className="text-gradient">completa</span> para o seu{" "}
+          <span className="text-gradient">negócio</span>
         </h1>
         <p className="mt-6 max-w-2xl text-pretty text-lg leading-relaxed text-white/70 md:text-xl">
-          A OMNYGEN une engenharia de software premium, design de alta conversão
-          e performance inigualável para transformar sua visão em tecnologia de
-          impacto real.
+          Da ideia à publicação, a OMNYGEN desenvolve sites, aplicativos,
+          sistemas e automações com código próprio, e continua ao seu lado
+          depois da entrega.
         </p>
+        <ul
+          aria-label="O que fazemos"
+          className="mt-8 flex max-w-2xl flex-wrap justify-center gap-2"
+        >
+          {highlights.map((item) => (
+            <li
+              key={item}
+              className="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-semibold text-white/75 sm:text-sm"
+            >
+              {item}
+            </li>
+          ))}
+        </ul>
         <div className="mt-10 flex flex-col gap-4 sm:flex-row">
           <a
             href={whatsappLink(
@@ -33,10 +55,10 @@ export function Hero() {
             <ArrowRight className="size-5" aria-hidden="true" />
           </a>
           <a
-            href="#expertise"
+            href="#servicos"
             className="inline-flex items-center justify-center rounded-full border border-white/15 px-8 py-4 font-semibold text-white/90 transition-colors hover:bg-white/5"
           >
-            Nossa Expertise
+            Ver Serviços
           </a>
         </div>
       </div>

@@ -11,8 +11,8 @@ export function ContactCta() {
             negócio?
           </h2>
           <p className="mt-5 max-w-xl text-pretty text-lg text-white/65">
-            Entre em contato direto pelo WhatsApp. Estamos prontos para desenhar
-            a arquitetura perfeita para o seu site ou aplicativo.
+            Conte o que você precisa pelo WhatsApp. Respondemos com uma
+            proposta para o seu site, aplicativo, sistema ou automação.
           </p>
           <a
             href={whatsappLink("Olá! Quero iniciar um projeto com a OMNYGEN.")}
